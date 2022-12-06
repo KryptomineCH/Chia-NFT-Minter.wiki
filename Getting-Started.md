@@ -13,3 +13,11 @@ First you create a folder for your collection like so:
 3. You may now start the application. But before, I recommend to Preoceed with `Initializing a Collection`
 
 ## initializing a collection
+1. It is recommended to put the collection-logo and the collection-banner into the folder right away.  
+If you do not have a collection banner & logo right away, don't worry! The application will automatically place a placeholder file into your folder which you can replace at any given time.
+### recommendations:
+- The Banner must have the Word `Banner` in its Name.
+- The Banner Aspect ratio is recommended to be 2:1
+- The Logo/Collection Icon must have the Word "Logo" in its Name.
+- The Logo is recommended to be square
+![image](https://user-images.githubusercontent.com/117320700/206050947-a27d51c7-6cdb-4196-bb85-87318c769d5b.png)
