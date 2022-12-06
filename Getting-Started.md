@@ -4,7 +4,7 @@ Below you can find a setup guide for the application.
 ## Installation
 1. Installing the application
 The Application is portable. It does not need to be installed!  
-First you create a folder for your collection like so:
+First you create a folder for your collection like so:  
 ![image](https://user-images.githubusercontent.com/117320700/206048889-7d19abed-99cc-4d29-b9ad-041190517e22.png)
 
 2. Simply place the KryptoMine-Minter inside:
