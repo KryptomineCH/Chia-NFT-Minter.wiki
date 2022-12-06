@@ -24,4 +24,6 @@ If you do not have a collection banner & logo right away, don't worry! The appli
 
 2. Start the Application now  
 You will be greeted with a small info stating that no missing NFT's have been found:  
-![image](https://user-images.githubusercontent.com/117320700/206051247-e99daf30-1a6f-4eab-a73f-63eb7e492e8c.png)
+![image](https://user-images.githubusercontent.com/117320700/206051247-e99daf30-1a6f-4eab-a73f-63eb7e492e8c.png)  
+Additionally, you may notice Folders beeing created in the Background. But more on that Later.
+
