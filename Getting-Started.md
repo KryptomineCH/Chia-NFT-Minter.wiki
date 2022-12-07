@@ -27,5 +27,12 @@ You will be greeted with a small info stating that no missing NFT's have been fo
 ![image](https://user-images.githubusercontent.com/117320700/206051247-e99daf30-1a6f-4eab-a73f-63eb7e492e8c.png)  
 Additionally, you may notice Folders beeing created in the Background. But more on that Later.
 
+3. The application should greet you with the Colection overview page.  
+if you set the logo and banner file correctly, it should be displayed:  
+![image](https://user-images.githubusercontent.com/117320700/206052181-b18b3bae-f288-4354-b9b2-d4439e1f3e1d.png)
+in case you dont have Header/Banner yet or the Software didnt recognize them, you will find the Placeholder images:  
+![image](https://user-images.githubusercontent.com/117320700/206052417-efe92fa9-507c-40bc-a8af-f8ea88439934.png)
+
+
 3. Set the Storage.NFT Api Key  
 First of all, your application needs a storage.nft key to be able to actually upload the collection banner & website as well als the Media Files later on to NFT.Storage. The Application will remind you when you try to do an action which requires an API Connection (for example saving the Collection Information)
