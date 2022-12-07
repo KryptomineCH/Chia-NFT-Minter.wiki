@@ -49,3 +49,17 @@ When you edit an Existing collection, the Software should find the UUID of the c
 
 ### Series Total  
 This is the amount of images  which your collection should have in the end. In case you have all images already, it should count automatically, unless you saved the Collection Information already. It is very important that the count of images is same on all information hence it is only counted automatically at the point of first saving.
+![image](https://user-images.githubusercontent.com/117320700/206059701-0f46a273-8985-4da6-8449-ce7d06607fe2.png)
+
+### Attributes  
+The collection will be initialized with 3 social media attributes. You can remove them with the red `X` or add custom attributes with the `Add Attribute` Button.
+the attributes `Baner` & `Logo` are automatic attributes and should not be handled manually. They are there to see if the Upload to NFT.Storage was successful.
+
+### Saving  
+Click `Save` to save the collection information.  
+- ChiaMinter will automatically update Collection Information in all unminted NFT's (this is important, because the information may not change after an nft has been minted.  
+If you still wish to Proceed, you need to delete the rpc-files from the rpc folder first
+- Chiaminter will atomatically check the local logo and banner against the version currently stored on nft.storage and update the files on nft.storage.  
+**WARNING:** Once the first nfts of the collection are minted, it is strongly recommended to not change the logo anymore (as counts for all metadata information) The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)
+If the Upload was successful, you will find their NFT.Storage Links automatically added. You can enter the Link in a Webbrowser and see the uploaded image which is then on the filecoin Blockchain:  
+![image](https://user-images.githubusercontent.com/117320700/206061376-26b3e509-6941-4f01-988a-368cf1f2cb77.png)
