@@ -41,3 +41,11 @@ Within the collection page, things should be fairly self explanatory.
 ### Collection Name & Description  
 Enter a description which the Customer will see about the collection:
 ![image](https://user-images.githubusercontent.com/117320700/206058237-03102a81-97c8-4692-9d70-af62b230ad0a.png)
+
+### Collection ID  
+This is a unique identifier of your collection.  
+The Software will automatically generate a unique identifier (UUID) for you. Do not change this unless you know what you are doing!  
+When you edit an Existing collection, the Software should find the UUID of the collection automatically.  
+
+### Series Total  
+This is the amount of images  which your collection should have in the end. In case you have all images already, it should count automatically, unless you saved the Collection Information already. It is very important that the count of images is same on all information hence it is only counted automatically at the point of first saving.
