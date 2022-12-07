@@ -34,3 +34,6 @@ To see the File, perhaps you have to enable hidden files:
 ![image](https://user-images.githubusercontent.com/117320700/206056672-76622ef4-83f8-4796-bf00-29734d6f9cb5.png)
 
 You can copy this file over to other collections in order to skip the setup in other collections.
+
+# Generating the Collection Information
+**WARNING: ** make sure your NFT.Storage API Key is set up *FIRST*
