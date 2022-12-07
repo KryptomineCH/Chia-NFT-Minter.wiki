@@ -35,9 +35,9 @@ To see the File, perhaps you have to enable hidden files:
 
 You can copy this file over to other collections in order to skip the setup in other collections.
 
-# Generating the Collection Information
+# Generating the Collection Information  
 **Warning:** Once the first nfts of the collection are minted, it is strongly recommended to not change the Collection Information anymore!  
-The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)
+The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)  
 **WARNING:** make sure your NFT.Storage API Key is set up *FIRST*  
 Within the collection page, things should be fairly self explanatory.  
 ### Collection Name & Description  
