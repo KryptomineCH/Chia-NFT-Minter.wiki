@@ -19,6 +19,11 @@ if you set the logo and banner file correctly, it should be displayed:
 in case you dont have Header/Banner yet or the Software didnt recognize them, you will find the Placeholder images:  
 ![image](https://user-images.githubusercontent.com/117320700/206052417-efe92fa9-507c-40bc-a8af-f8ea88439934.png)
 
+# Add Images to the Collection  
+Upon start of the application, Cia Minter generates a specific directory Structure:  
+![image](https://user-images.githubusercontent.com/117320700/206151519-98ed9343-0f6e-47fe-ba0b-f270986a12ba.png)
+Place the nft Images which you have ready into the `final` folder:  
+![image](https://user-images.githubusercontent.com/117320700/206151712-3879450c-d158-46f0-9dd9-78a03158c696.png)
 
 # Ntorage.NFT Api Key  
 The NFT.Storage api key is required in order to upload nft-Mmdia files to nft.storage
