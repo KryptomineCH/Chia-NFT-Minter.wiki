@@ -29,7 +29,7 @@ Head over to the `Settings`-Tab, insert your API KEY and click set!
 ![image](https://user-images.githubusercontent.com/117320700/206054292-500dc7a9-f4fb-4c96-a147-54ef9a450d5f.png)
 ## API Keyfile  
 The Application encrypts the API key and stores the Encrypted key in the Collection with the file `api.id`  
-The file can only be used on that machine / user and is otherwise unusable. If yu switch computer or components you may have to set the api key again.
+The file can only be used on that machine / user and is otherwise unusable. If you switch computer or components you may have to set the api key again.
 To see the File, perhaps you have to enable hidden files:
 ![image](https://user-images.githubusercontent.com/117320700/206056672-76622ef4-83f8-4796-bf00-29734d6f9cb5.png)
 
