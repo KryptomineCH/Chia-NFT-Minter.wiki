@@ -9,4 +9,9 @@
 ![image](https://user-images.githubusercontent.com/117320700/206052977-f5a21d85-e66e-4a7b-96ab-c3c2fb2796ee.png)
 
 5. Give your Key a name. You only need 1 key for one account!
-![image](https://user-images.githubusercontent.com/117320700/206053024-5a2c0136-e8c4-47d2-9a63-a462fefb249c.png)
+![image](https://user-images.githubusercontent.com/117320700/206053207-10b7a725-de17-4d9f-969f-02df610c8cc6.png)
+
+6. You will find your API Key in the List of your keys.  
+**IMPORTANT:** your key is like a password to your account, don't share your key to anyone!
+![image](https://user-images.githubusercontent.com/117320700/206053502-00ffd4b2-f817-4a60-ab52-7ff34909fd51.png)
+
