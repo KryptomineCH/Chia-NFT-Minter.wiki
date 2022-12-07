@@ -27,7 +27,7 @@ First of all, your application needs a storage.nft key to be able to actually up
 If you dont have a Key yet: [How to obtain an NFT.Storage Api Key](https://github.com/KryptomineCH/Chia-NFT-Minter/wiki/How-to-Obtain-NFT.Storage-api-keys  )  
 Head over to the `Settings`-Tab, insert your API KEY and click set!
 ![image](https://user-images.githubusercontent.com/117320700/206054292-500dc7a9-f4fb-4c96-a147-54ef9a450d5f.png)
-##API Keyfile
+## API Keyfile  
 The Application encrypts the API key and stores the Encrypted key in the Collection with the file `api.id`  
 The file can only be used on that machine / user and is otherwise unusable. If yu switch computer or components you may have to set the api key again.
 To see the File, perhaps you have to enable hidden files:
