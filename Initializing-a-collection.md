@@ -36,4 +36,8 @@ To see the File, perhaps you have to enable hidden files:
 You can copy this file over to other collections in order to skip the setup in other collections.
 
 # Generating the Collection Information
-**WARNING: ** make sure your NFT.Storage API Key is set up *FIRST*
+**WARNING:** make sure your NFT.Storage API Key is set up *FIRST*  
+Within the collection page, things should be fairly self explanatory.  
+### Collection Name & Description  
+Enter a description which the Customer will see about the collection:
+![image](https://user-images.githubusercontent.com/117320700/206058237-03102a81-97c8-4692-9d70-af62b230ad0a.png)
