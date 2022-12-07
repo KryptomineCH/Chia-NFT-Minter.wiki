@@ -36,6 +36,8 @@ To see the File, perhaps you have to enable hidden files:
 You can copy this file over to other collections in order to skip the setup in other collections.
 
 # Generating the Collection Information
+**Warning:** Once the first nfts of the collection are minted, it is strongly recommended to not change the Collection Information anymore!  
+The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)
 **WARNING:** make sure your NFT.Storage API Key is set up *FIRST*  
 Within the collection page, things should be fairly self explanatory.  
 ### Collection Name & Description  
@@ -60,6 +62,6 @@ Click `Save` to save the collection information.
 - ChiaMinter will automatically update Collection Information in all unminted NFT's (this is important, because the information may not change after an nft has been minted.  
 If you still wish to Proceed, you need to delete the rpc-files from the rpc folder first
 - Chiaminter will atomatically check the local logo and banner against the version currently stored on nft.storage and update the files on nft.storage.  
-**WARNING:** Once the first nfts of the collection are minted, it is strongly recommended to not change the logo anymore (as counts for all metadata information) The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)
+**WARNING:** Once the first nfts of the collection are minted, it is strongly recommended to not change the logo anymore (as counts for all metadata information) The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)  
 If the Upload was successful, you will find their NFT.Storage Links automatically added. You can enter the Link in a Webbrowser and see the uploaded image which is then on the filecoin Blockchain:  
 ![image](https://user-images.githubusercontent.com/117320700/206061376-26b3e509-6941-4f01-988a-368cf1f2cb77.png)
