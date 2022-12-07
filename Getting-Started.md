@@ -38,4 +38,5 @@ in case you dont have Header/Banner yet or the Software didnt recognize them, yo
 First of all, your application needs a storage.nft key to be able to actually upload the collection banner & website as well als the Media Files later on to NFT.Storage. The Application will remind you when you try to do an action which requires an API Connection (for example saving the Collection Information)  
 https://github.com/KryptomineCH/Chia-NFT-Minter/wiki/How-to-Obtain-NFT.Storage-api-keys  
 Head over to the `Settings`-Tab, insert your API KEY and click set!
+![image](https://user-images.githubusercontent.com/117320700/206054292-500dc7a9-f4fb-4c96-a147-54ef9a450d5f.png)
 
