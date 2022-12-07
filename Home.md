@@ -1,4 +1,8 @@
 # Welcome to the Chia-NFT-Minter wiki!  
+[Exising Issues](https://github.com/KryptomineCH/Chia-NFT-Minter/issues)  
+[Report an Issue](https://github.com/KryptomineCH/Chia-NFT-Minter/issues/new)  
+[Releases](https://github.com/KryptomineCH/Chia-NFT-Minter/releases)  
+
 Below you can find a setup guide for the application.
 
 ## Installation
