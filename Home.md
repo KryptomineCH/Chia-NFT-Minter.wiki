@@ -5,7 +5,7 @@
 
 Below you can find a setup guide for the application.
 
-## Installation
+# Installation
 1. Installing the application
 The Application is portable. It does not need to be installed!  
 First you create a folder for your collection like so:  
