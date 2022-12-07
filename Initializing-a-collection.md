@@ -36,12 +36,12 @@ To see the File, perhaps you have to enable hidden files:
 You can copy this file over to other collections in order to skip the setup in other collections.
 
 # Generating the Collection Information  
-**Warning:** Once the first nfts of the collection are minted, it is strongly recommended to not change the Collection Information anymore!  
+**`WARNING:`** Once the first nfts of the collection are minted, it is strongly recommended to not change the Collection Information anymore!  
 The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)  
-**WARNING:** make sure your NFT.Storage API Key is set up *FIRST*  
+**`WARNING:`** make sure your NFT.Storage API Key is set up *FIRST*  
 Within the collection page, things should be fairly self explanatory.  
 ### Collection Name & Description  
-Enter a description which the Customer will see about the collection:
+Enter a description which the Customer will see about the collection:  
 ![image](https://user-images.githubusercontent.com/117320700/206058237-03102a81-97c8-4692-9d70-af62b230ad0a.png)
 
 ### Collection ID  
@@ -50,7 +50,7 @@ The Software will automatically generate a unique identifier (UUID) for you. Do 
 When you edit an Existing collection, the Software should find the UUID of the collection automatically.  
 
 ### Series Total  
-This is the amount of images  which your collection should have in the end. In case you have all images already, it should count automatically, unless you saved the Collection Information already. It is very important that the count of images is same on all information hence it is only counted automatically at the point of first saving.
+This is the amount of images  which your collection should have in the end. In case you have all images already, it should count automatically, unless you saved the Collection Information already. It is very important that the count of images is same on all information hence it is only counted automatically at the point of first saving.  
 ![image](https://user-images.githubusercontent.com/117320700/206059701-0f46a273-8985-4da6-8449-ce7d06607fe2.png)
 
 ### Attributes  
