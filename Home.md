@@ -3,7 +3,8 @@
 [Report an Issue](https://github.com/KryptomineCH/Chia-NFT-Minter/issues/new)  
 [Releases](https://github.com/KryptomineCH/Chia-NFT-Minter/releases)  
 
-Below you can find a setup guide for the application.
+# Table of Content
+
 
 # Installation
 1. Installing the application
