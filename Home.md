@@ -12,4 +12,4 @@ First you create a folder for your collection like so:
 2. Simply place the KryptoMine-Minter inside:  
 <img src="https://user-images.githubusercontent.com/117320700/206049025-1e5e9ea9-bebb-4b62-8661-09a0a989688d.png" data-canonical-src="https://user-images.githubusercontent.com/117320700/206049025-1e5e9ea9-bebb-4b62-8661-09a0a989688d.png" height="250" />
 
-3. You may now start the application. But before, I recommend to Preoceed with `Initializing a Collection`
+3. You may now start the application. But before, I recommend to Preoceed with [`Initializing a Collection`](https://github.com/KryptomineCH/Chia-NFT-Minter/wiki/Initializing-a-collection)
