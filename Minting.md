@@ -7,4 +7,5 @@ You may need to refresh with the refresh button on the bottom left
 2. Click the Minting Button.  
 The files should automatically be upliaded to nft.storage and get a blue border.  
 While minting on the Blockchain, the border turns yellow.
-![image](https://user-images.githubusercontent.com/117320700/214278338-b03ca7a4-e401-4413-826b-3fc720b31bb2.png)
+![image](https://user-images.githubusercontent.com/117320700/214278540-48a42111-7a1a-4478-902a-3c473491b88e.png)
+
