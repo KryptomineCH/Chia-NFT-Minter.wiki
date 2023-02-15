@@ -12,7 +12,7 @@
 
 3. Start the application
 
-## initializing the settings
+# Initializing the settings
 It is important that you specify an NFT.Storage API Key. This will allow you to upload the NFTs to a decentralized blockchain storage which is a requirement for minting.
 In order to obtain an NFT.Storage api key, please refer to the page:
 [How to Obtain NFT.Storage api keys](https://github.com/KryptomineCH/Chia-NFT-Minter/wiki/How-to-Obtain-NFT.Storage-api-keys)
