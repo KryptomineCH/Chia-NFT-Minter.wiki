@@ -1,29 +1,12 @@
 # Collection Logo and Banner
-It is recommended to put the collection-logo and the collection-banner into the folder right away.  
-If you do not have a collection banner & logo right away, don't worry! The application will automatically place a placeholder file into your folder which you can replace at any given time.
-![image](https://user-images.githubusercontent.com/117320700/206050947-a27d51c7-6cdb-4196-bb85-87318c769d5b.png)
+When you start the application for the first time, you will see a placeholder collection logo and collection banner.
+You can click the import buttons on the left to select a new logo and banner
+![image](https://user-images.githubusercontent.com/117320700/219050844-0959ce7c-1b38-4df0-84a1-d191d11f1d1d.png)
+
 ### recommendations:
-- The Banner must have the Word `Banner` in its Name.
 - The Banner Aspect ratio is recommended to be 2:1
-- The Logo/Collection Icon must have the Word "Logo" in its Name.
 - The Logo is recommended to be square
-
-# Start the application for the first time
-You will be greeted with a small info stating that no missing NFT's have been found:  
-![image](https://user-images.githubusercontent.com/117320700/206051247-e99daf30-1a6f-4eab-a73f-63eb7e492e8c.png)  
-Additionally, you may notice Folders beeing created in the Background. But more on that Later.
-
-The application should greet you with the Colection overview page.  
-if you set the logo and banner file correctly, it should be displayed:  
-![image](https://user-images.githubusercontent.com/117320700/206052181-b18b3bae-f288-4354-b9b2-d4439e1f3e1d.png)
-in case you dont have Header/Banner yet or the Software didnt recognize them, you will find the Placeholder images:  
-![image](https://user-images.githubusercontent.com/117320700/206052417-efe92fa9-507c-40bc-a8af-f8ea88439934.png)
-
-# Add Images to the Collection  
-Upon start of the application, Cia Minter generates a specific directory Structure:  
-![image](https://user-images.githubusercontent.com/117320700/206151519-98ed9343-0f6e-47fe-ba0b-f270986a12ba.png)
-Place the nft Images which you have ready into the `final` folder:  
-![image](https://user-images.githubusercontent.com/117320700/206151712-3879450c-d158-46f0-9dd9-78a03158c696.png)
+- .png and .jpg are known to be supported
 
 # Ntorage.NFT Api Key  
 The NFT.Storage api key is required in order to upload nft-Mmdia files to nft.storage
@@ -42,7 +25,7 @@ You can copy this file over to other collections in order to skip the setup in o
 
 # Generating the Collection Information  
 **`WARNING:`** Once the first nfts of the collection are minted, it is strongly recommended to not change the Collection Information anymore!  
-The behavior on explorer pages is kind of untested. Most update their informatoin only once (from the first nft of the collection)  
+The behavior on explorer pages is kind of untested. Most update their information only once (from the first nft of the collection)  
 **`WARNING:`** make sure your NFT.Storage API Key is set up *FIRST*  
 Within the collection page, things should be fairly self explanatory.  
 ### Collection Name & Description  
