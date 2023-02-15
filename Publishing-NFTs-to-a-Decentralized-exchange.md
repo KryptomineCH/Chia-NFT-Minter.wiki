@@ -1,0 +1,1 @@
+In order to generate and publish the offer Files, Head over to the offering tab and click on the offt button in the bottom left.
